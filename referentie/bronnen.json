@@ -1,0 +1,207 @@
+{
+ "ontwerpers": [
+  {
+   "naam": "C.P. van Genk",
+   "rol": "architect",
+   "sterfjaar": 1914
+  }
+ ],
+ "bronnen": [
+  {
+   "id": "RM517146",
+   "soort": "register",
+   "titel": "Rijksmonumentenregister 517146, Steenbergsestraat 1 A, 4611 TC te Bergen op Zoom",
+   "maker": "Rijksdienst voor het Cultureel Erfgoed",
+   "licentie": "CC0",
+   "licentie_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.nl",
+   "url": "https://monumentenregister.cultureelerfgoed.nl/monumenten/517146",
+   "gebruik": [
+    "feiten"
+   ],
+   "opgehaald": "2026-12-26T22:05:27Z"
+  },
+  {
+   "soort": "meetgegevens",
+   "gebruik": [
+    "maten",
+    "gegevens"
+   ],
+   "id": "AHN",
+   "titel": "Actueel Hoogtebestand Nederland (DSM en DTM, 0,5 m)",
+   "maker": "Het Waterschapshuis / Rijkswaterstaat",
+   "licentie": "CC0",
+   "licentie_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.nl",
+   "url": "https://service.pdok.nl/rws/ahn/wcs/v1_0?service=WCS&request=GetCapabilities",
+   "onderdelen": "hoogtes, erf en begroeiing",
+   "opgehaald": "2026-12-26T22:05:29Z"
+  },
+  {
+   "soort": "meetgegevens",
+   "gebruik": [
+    "maten",
+    "gegevens"
+   ],
+   "id": "LUCHT",
+   "titel": "Luchtfoto's 2026, 2025, 2024",
+   "maker": "Beeldmateriaal Nederland",
+   "licentie": "CC BY 4.0",
+   "licentie_url": "https://creativecommons.org/licenses/by/4.0/deed.nl",
+   "naamsvermelding": "Beeldmateriaal.nl, via PDOK (uitsnede)",
+   "url": "https://www.beeldmateriaal.nl/",
+   "onderdelen": "plattegrond en daken",
+   "opgehaald": "2026-12-26T22:05:29Z"
+  },
+  {
+   "soort": "meetgegevens",
+   "gebruik": [
+    "maten",
+    "gegevens"
+   ],
+   "id": "3DBAG",
+   "titel": "3DBAG, gebouwen lod 2.2",
+   "maker": "3D geoinformation research group (TU Delft) en 3DGI",
+   "licentie": "CC BY 4.0",
+   "licentie_url": "https://creativecommons.org/licenses/by/4.0/",
+   "naamsvermelding": "© 3DBAG by 3D geoinformation research group and 3DGI",
+   "url": "https://docs.3dbag.nl/en/copyright/",
+   "onderdelen": "buurpanden in de renders en het eerste blokmodel",
+   "opgehaald": "2026-12-26T22:05:29Z"
+  },
+  {
+   "soort": "meetgegevens",
+   "gebruik": [
+    "maten",
+    "gegevens"
+   ],
+   "id": "BAG",
+   "titel": "Basisregistratie Adressen en Gebouwen (via 3DBAG en PDOK Locatieserver)",
+   "maker": "Kadaster",
+   "licentie": "CC0",
+   "licentie_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.nl",
+   "url": "https://service.pdok.nl/lv/bag/wfs/v2_0?service=WFS&request=GetCapabilities",
+   "onderdelen": "omtrek",
+   "opgehaald": "2026-12-26T22:05:29Z"
+  },
+  {
+   "soort": "foto",
+   "titel": "Overzicht voorgevels hoekpand, winkel - Bergen op Zoom - 20346319 - RCE.jpg",
+   "maker": "Koning, J. de (Fotograaf)",
+   "licentie": "CC BY-SA 4.0",
+   "licentie_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "naamsvermelding": "Rijksdienst voor het Cultureel Erfgoed",
+   "datum": "1996",
+   "url": "https://commons.wikimedia.org/wiki/File:Overzicht_voorgevels_hoekpand,_winkel_-_Bergen_op_Zoom_-_20346319_-_RCE.jpg",
+   "versie": "https://commons.wikimedia.org/w/index.php?oldid=1139448284",
+   "sha1_origineel": "02dc02c115c9a93ab6dfd5372737c5d4fffa4fab",
+   "bestand": "Overzicht_voorgevels_hoekpand_winkel_-_Bergen_op_Zoom_-_20346319_-_RCE.jpg",
+   "sha256": "0d2434f56daac4e1e54dfddc523bab8ab094a362cf4c35f914d664aa7a2dbc34",
+   "verkleind": true,
+   "opgehaald": "2026-12-26T22:05:42Z",
+   "gebruik": [
+    "maten",
+    "voorbeeld"
+   ],
+   "id": "B01",
+   "onderdelen": "gevels, erker, topgevel, balkons"
+  },
+  {
+   "soort": "foto",
+   "titel": "RM517146 Bergen op Zoom - Steenbergsestraat 1.jpg",
+   "maker": "Michiel1972",
+   "licentie": "CC BY-SA 3.0",
+   "licentie_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "naamsvermelding": "",
+   "datum": "2010-11-14",
+   "url": "https://commons.wikimedia.org/wiki/File:RM517146_Bergen_op_Zoom_-_Steenbergsestraat_1.jpg",
+   "versie": "https://commons.wikimedia.org/w/index.php?oldid=1121342684",
+   "sha1_origineel": "202024a334542ec64078b3b43bbb9e239736368d",
+   "bestand": "RM517146_Bergen_op_Zoom_-_Steenbergsestraat_1.jpg",
+   "sha256": "fce000f99a458065b24c62ddba20230cfc90ef482d20102f67f2ee257b74717e",
+   "verkleind": true,
+   "opgehaald": "2026-12-26T22:05:43Z",
+   "gebruik": [
+    "maten",
+    "voorbeeld"
+   ],
+   "id": "B02",
+   "onderdelen": "gevels, erker, topgevel, balkons"
+  },
+  {
+   "soort": "foto",
+   "titel": "Voorgevel - Bergen op Zoom - 20033443 - RCE.jpg",
+   "maker": "Loek Tangel",
+   "licentie": "CC BY-SA 4.0",
+   "licentie_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "naamsvermelding": "Rijksdienst voor het Cultureel Erfgoed",
+   "datum": "1978-12",
+   "url": "https://commons.wikimedia.org/wiki/File:Voorgevel_-_Bergen_op_Zoom_-_20033443_-_RCE.jpg",
+   "versie": "https://commons.wikimedia.org/w/index.php?oldid=1017374368",
+   "sha1_origineel": "3d0646bff348d7fe1f1d305409a24cb3579c67e9",
+   "bestand": "Voorgevel_-_Bergen_op_Zoom_-_20033443_-_RCE.jpg",
+   "sha256": "372d258efc7744ff8fdb9423586782322e8c09e86d433a400eb73afba26f463e",
+   "verkleind": true,
+   "opgehaald": "2026-12-26T22:05:48Z",
+   "gebruik": [
+    "maten",
+    "voorbeeld"
+   ],
+   "id": "B03",
+   "onderdelen": "gevels, erker, topgevel, balkons"
+  },
+  {
+   "soort": "webpagina",
+   "titel": "Muurreclame Simon de Wit",
+   "maker": "bergenopzoom.nu",
+   "licentie": "alle rechten voorbehouden",
+   "licentie_url": null,
+   "datum": "2023",
+   "url": "https://bergenopzoom.nu/muur-reclames/",
+   "herkomst": null,
+   "bestand": null,
+   "sha256": null,
+   "gebruik": [
+    "maten",
+    "voorbeeld"
+   ],
+   "onderdelen": "noordgevel, muurschildering, deurtravee",
+   "toestemming": null,
+   "opgehaald": "2026-12-26T22:08:58Z",
+   "id": "B04"
+  },
+  {
+   "soort": "webpagina",
+   "titel": "Een hoekpand in Bergen op Zoom",
+   "maker": "Jan van Oudheusden / Erfgoed Brabant",
+   "licentie": "alle rechten voorbehouden",
+   "licentie_url": null,
+   "datum": "2018-03-14",
+   "url": "https://erfgoedbrabantverhalen.nl/verhalen/artikel/een-hoekpand-in-bergen-op-zoom/",
+   "herkomst": null,
+   "bestand": null,
+   "sha256": null,
+   "gebruik": [
+    "feiten"
+   ],
+   "onderdelen": null,
+   "toestemming": null,
+   "opgehaald": "2026-12-26T22:08:58Z",
+   "id": "B05"
+  },
+  {
+   "soort": "foto",
+   "id": "B06",
+   "titel": "Achterkant vanaf het westen",
+   "maker": "onbekend",
+   "licentie": "onbekend",
+   "herkomst": "Aangeleverd door de opdrachtgever",
+   "bestand": "achterkant_west.png",
+   "sha256": "9ce0e16672cd4f77adb3da2c56a518684dea70d2fcc4ef405ba96a190c65dd4e",
+   "opgehaald": "2026-12-26T23:10:00Z",
+   "gebruik": [
+    "maten"
+   ],
+   "onderdelen": "achterkant: liftschacht, bordes, kleine schoorsteen, regenpijpen",
+   "notitie": "Alleen gebruikt om maten en vormen af te lezen; de foto zelf wordt niet gepubliceerd."
+  }
+ ]
+}
